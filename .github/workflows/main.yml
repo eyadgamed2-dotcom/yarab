@@ -1,7 +1,3 @@
-
-RDP.txt
-
-100%
 name: win 11 + tailscale + Download.bat script 
 
 on:
@@ -135,4 +131,3 @@ jobs:
               Write-Host "[$(Get-Date)] RDP Active - Use Ctrl+C in workflow to terminate"
               Start-Sleep -Seconds 300
           }
-Displaying RDP.txt.
